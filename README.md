@@ -16,5 +16,5 @@ Stack trace:
 # 3
 
 Email:
-![email1](email1.pnd)
-![email2](email2.pnd)
+![email1](email1.png)
+![email2](email2.png)
